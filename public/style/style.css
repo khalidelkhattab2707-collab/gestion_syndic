@@ -1,0 +1,103 @@
+/* Material Symbols */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+}
+
+/* Body font */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* No scrollbar */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Glass Panel Effect */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 768px) {
+    .grid-cols-1.md\\:grid-cols-2 {
+        grid-template-columns: 1fr;
+    }
+    .lg\\:col-span-2 {
+        grid-column: span 1;
+    }
+    .w-64 {
+        width: 100%;
+        position: relative;
+        height: auto;
+    }
+    .ml-64 {
+        margin-left: 0;
+    }
+    .fixed.left-0 {
+        position: relative;
+    }
+    .hidden.md\\:flex {
+        display: flex;
+    }
+}
+
+/* RTL Support */
+html[dir="rtl"] {
+    direction: rtl;
+}
+
+[dir="rtl"] .text-left {
+    text-align: right;
+}
+
+[dir="rtl"] .text-right {
+    text-align: left;
+}
+
+[dir="rtl"] .pl-12 {
+    padding-left: 0;
+    padding-right: 3rem;
+}
+
+[dir="rtl"] .pr-4 {
+    padding-right: 0;
+    padding-left: 1rem;
+}
+
+[dir="rtl"] .left-0 {
+    left: auto;
+    right: 0;
+}
+
+[dir="rtl"] .right-0 {
+    right: auto;
+    left: 0;
+}
+
+/* Additional mobile responsiveness */
+@media (max-width: 768px) {
+    aside {
+        display: none;
+    }
+    aside.md\\:flex, aside[id="sidebar"] {
+        display: none;
+    }
+    aside.md\\:flex.md\\:flex, aside[id="sidebar"].md\\:flex {
+        display: flex;
+    }
+    main {
+        padding-left: 0;
+    }
+    main.md\\:pl-64, main.md\\:ml-64 {
+        padding-left: 0;
+    }
+    .md\\:hidden {
+        display: block;
+    }
+    .hidden.md\\:flex {
+        display: none;
+    }
+}
